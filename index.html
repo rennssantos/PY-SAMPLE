@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Receipt Generator</title>
+
+    <!-- PyScript CSS & JS -->
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h2>OBMC LT Supplies 1</h2>
+        
+        <div class="menu-item">
+            <label><input type="checkbox" class="item" value="100.00"> Ball Cap</label>
+            <p>₱100.00</p>
+        </div>
+        
+        <div class="menu-item">
+            <label><input type="checkbox" class="item" value="60.00"> Tickler</label>
+            <p>₱60.00</p>
+        </div>
+        
+        <div class="menu-item">
+            <label><input type="checkbox" class="item" value="500.00"> Garrison Belt</label>
+            <p>₱500.00</p>
+        </div>
+        
+        <div class="menu-item">
+            <label><input type="checkbox" class="item" value="120.00"> Metal Polish</label>
+            <p>₱120.00</p>
+        </div>
+
+        <button id="calc-btn">Generate Receipt</button>
+
+        <div class="receipt">
+            <h3>Receipt</h3>
+            <div class="receipt-row">
+                <p>Subtotal:</p>
+                <div id="subtotal">₱0.00</div>
+            </div>
+            <div class="receipt-row">
+                <p>VAT (12%):</p>
+                <div id="vat">₱0.00</div>
+            </div>
+            <div class="receipt-row total-row">
+                <p>Total Amount:</p>
+                <div id="total">₱0.00</div>
+            </div>
+        </div>
+    </div>
+
+    <py-script src="main.py"></py-script>
+</body>
+</html>
