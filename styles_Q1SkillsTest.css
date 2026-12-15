@@ -1,0 +1,132 @@
+.navbar {
+     background: linear-gradient(rgb(219, 134, 193), rgb(224, 159, 189));
+     padding: 3px 20px;
+     display: flex;
+     align-items: center;
+     justify-content: space-between;
+     border-radius: 40px;
+ }
+ 
+ .navbar #logo {
+    margin-left: 25px;
+    margin-bottom:;
+     height: 150px;
+     width: 150px;
+ }
+ 
+ .nav-links {
+     list-style: none;
+     display: flex;
+     gap: 20px;
+     margin-right:25px;
+ }
+ 
+ .nav-links a {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+     color: aliceblue;
+     text-decoration: none;
+     font-weight: bold;
+ }
+
+body{
+    text-align: center;
+    background: linear-gradient(white, rgb(247, 209, 230));
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-image: url(https://i.pinimg.com/736x/29/22/e6/2922e646b53fbfc4d382b8dfcd75dcaa.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.contact{
+    background-color: rgba(255, 255, 255, 0.301);
+    border: dotted 3px rgb(186, 225, 186);
+    border-radius: 30px;
+    text-align: left;
+    margin-left:450px;
+    margin-right: 450px;
+    padding-right: 50px;
+    padding-left: 50px;
+}
+
+#name, #email{
+    width: 400px;
+    height: 20px;
+}
+
+#contactmetext{
+    padding-top: 5px;
+    text-align: center;
+    color: rgb(60, 49, 70);
+}
+
+.works{
+    text-align: left;
+    margin-left: 600px;
+    color: aliceblue;
+}
+
+footer{
+    margin-top: 25px;
+    padding: 15px;
+    background: linear-gradient(rgb(224, 159, 189),rgb(219, 134, 193));
+    color: aliceblue;
+    border-radius: 40px;
+}
+
+#submit{
+    color: white;
+    background: linear-gradient(rgb(151, 82, 121), rgb(129, 63, 112));
+    border-color: white;
+    box-shadow:4px 3px 3px rgba(23, 35, 56, 0.292);
+    border-radius: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    width: 150px;
+    height: 30px;
+}
+
+#art{
+    height: 150px;
+    width: 200px;
+    border-radius: 10px;
+    border: solid 3px rgb(227, 184, 216);
+    display: inline-block;
+    padding: 2px;
+}
+
+dl{
+    text-align: right;
+    margin-right: 600px;
+}
+
+ul{
+    list-style: none;
+    text-align: left;
+    display: inline-block;
+}
+
+#me{
+    margin-top: 60px;
+    border-radius: 50px;
+    height: 160px;
+    width: 160px;
+}
+
+#MarsTname{
+    color: rgb(60, 49, 70);
+}
+
+h1, p{
+    color:aliceblue;
+}
+h3{
+    color: rgb(60, 49, 70);
+}
+
+#worksh1, #abouth1{
+    background-color: rgba(255, 255, 255, 0.221);
+    border: solid 2px rgb(205, 183, 199);
+    padding: 5px;
+    padding-left: 10px;
+    padding-right: 10px;
+    border-radius: 40px;
+} 
