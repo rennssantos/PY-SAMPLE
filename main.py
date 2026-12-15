@@ -1,35 +1,40 @@
-try:
-    from pyscript import when
-    from js import document
-except ModuleNotFoundError:
-    def when(*args, **kwargs):
-        def decorator(func):
-            return func
-        return decorator
+from pyscript import document, display
 
-    class _FallbackDocument:
-        @staticmethod
-        def querySelectorAll(selector):
-            return []
+def create_order(e) :
 
-        @staticmethod
-        def getElementById(element_id):
-            return type("Element", (), {"innerText": ""})()
+    prod1 = document.getElementById("item1")
+    prod2 = document.getElementById("item2")
+    prod3 = document.getElementById("item3")
+    prod4 = document.getElementById("item4")
+    prod5 = document.getElementById("item5")
+    prod6 = document.getElementById("item6")
+    prod7 = document.getElementById("item7")
+    prod8 = document.getElementById("item8")
+    prod9 = document.getElementById("item9")
+    prod10 = document.getElementById("item10")
+    
 
-    document = _FallbackDocument()
+    subtotal = (float(prod1.value) * prod1.checked
+    + float(prod2.value) * prod2.checked 
+    + float(prod3.value) * prod3.checked 
+    + float(prod4.value) * prod4.checked 
+    + float(prod5.value) * prod5.checked 
+    + float(prod6.value) * prod6.checked 
+    + float(prod7.value) * prod7.checked 
+    + float(prod8.value) * prod8.checked 
+    + float(prod9.value) * prod9.checked
+    + float(prod10.value) * prod10.checked )
 
-@when("click", "#calc-btn")
-def calculate_receipt(_event):
-    checkboxes = document.querySelectorAll('.item')
-    subtotal = 0.0
+    size = document.querySelector("input[name='size']:checked")
+    price = float(size.value)
 
-    for cb in checkboxes:
-        if cb.checked:
-            subtotal += float(cb.value)
+    subtotal = subtotal + price
 
-    vat = subtotal * 0.12
-    total = subtotal + vat
+    taxrate = 0.12
+    tax = subtotal * taxrate
+    grandtotal = subtotal + taxrate
 
-    document.getElementById('subtotal').innerText = f"₱{subtotal:.2f}"
-    document.getElementById('vat').innerText = f"₱{vat:.2f}"
-    document.getElementById('total').innerText = f"₱{total:.2f}"
+    display(f'Subtotal: Php {subtotal}', target="output1")
+    display(f'VAT: Php {tax}', target="output1", append=True)
+    display(f'Total Amount: Php {grandtotal}', target="output1", append=True)
+    display("Thank you for your order!", target="output1", append=True)
